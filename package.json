@@ -1,0 +1,15 @@
+{
+  "name": "ara1325-traditional-music-curator",
+  "version": "1.0.0",
+  "description": "ARA 1325 Traditional Music Curator \u2014 trilingual EN/PT/ES, local, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "test": "node --test tests/*.test.ts"
+  }
+}
