@@ -1,0 +1,77 @@
+{
+  "tracks": [
+    {
+      "title": "Roda de Viola do Sertão",
+      "region": "Sertão",
+      "genre": "moda de viola",
+      "year": 1962,
+      "durationSec": 214,
+      "contextScore": 92,
+      "rights": "clear"
+    },
+    {
+      "title": "Maracatu da Aurora",
+      "region": "Recife",
+      "genre": "maracatu",
+      "year": 1978,
+      "durationSec": 186,
+      "contextScore": 88,
+      "rights": "clear"
+    },
+    {
+      "title": "Congada do Rosário",
+      "region": "Minas Gerais",
+      "genre": "congada",
+      "year": 1955,
+      "durationSec": 243,
+      "contextScore": 95,
+      "rights": "unknown"
+    },
+    {
+      "title": "Fandango Caiçara",
+      "region": "Litoral do Paraná",
+      "genre": "fandango",
+      "year": 1984,
+      "durationSec": 172,
+      "contextScore": 81,
+      "rights": "clear"
+    },
+    {
+      "title": "Carimbó do Rio",
+      "region": "Pará",
+      "genre": "carimbó",
+      "year": 1971,
+      "durationSec": 198,
+      "contextScore": 86,
+      "rights": "clear"
+    },
+    {
+      "title": "Coco de Roda Antigo",
+      "region": "Paraíba",
+      "genre": "coco",
+      "year": 1949,
+      "durationSec": 154,
+      "contextScore": 90,
+      "rights": "restricted"
+    },
+    {
+      "title": "Xote da Feira",
+      "region": "Caruaru",
+      "genre": "xote",
+      "year": 1990,
+      "durationSec": 167,
+      "contextScore": 74,
+      "rights": "clear"
+    },
+    {
+      "title": "Modinha da Varanda",
+      "region": "Goiás",
+      "genre": "modinha",
+      "year": 1938,
+      "durationSec": 201,
+      "contextScore": 84,
+      "rights": "unknown"
+    }
+  ],
+  "targetMinutes": 14
+}
